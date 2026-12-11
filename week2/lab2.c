@@ -16,7 +16,7 @@ int main()
     if (s >= 9){
         dis = 40;
     }else if (s>=6){
-        dis = 30
+        dis = 30;
     }else if (s>=3) {
 
     }
